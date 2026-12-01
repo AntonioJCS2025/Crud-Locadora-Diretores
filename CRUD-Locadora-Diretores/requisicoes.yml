@@ -1,0 +1,336 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1764769685260
+  modified: 1764769685260
+  description: ""
+collection:
+  - name: Testes
+    meta:
+      id: fld_49a7005ff3fd48a8b7dd36389fadbd77
+      created: 1790123530890
+      modified: 1791931771698
+      sortKey: -1790123530890
+      description: ""
+    children:
+      - url: localhost:3000/
+        name: Teste API
+        meta:
+          id: req_24d334e823674790b532f2c8505b1f30
+          created: 1788302256555
+          modified: 1790123549603
+          isPrivate: false
+          description: ""
+          sortKey: -1790123549580
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/test
+        name: Teste conexão banco
+        meta:
+          id: req_655312e2dc1a46898964b54a079ca837
+          created: 1788303349206
+          modified: 1790123615691
+          isPrivate: false
+          description: ""
+          sortKey: -1790123549780
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/test/tables
+        name: Teste listar tabelas banco
+        meta:
+          id: req_dc971e44ff2a48fcbb2109256adb9399
+          created: 1788908475528
+          modified: 1790123611368
+          isPrivate: false
+          description: ""
+          sortKey: -1790123549680
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Generos
+    meta:
+      id: fld_3899af62745545d6a998d22f676639b7
+      created: 1790123625070
+      modified: 1790123683749
+      sortKey: -1790123625520
+      description: ""
+    children:
+      - url: localhost:3000/generos
+        name: Cria genero
+        meta:
+          id: req_6ab9c1a0c89449bab513f80447e6df35
+          created: 1790123452431
+          modified: 1793141328027
+          isPrivate: false
+          description: ""
+          sortKey: -1790123687825
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Ação"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/generos
+        name: Lista todos generos
+        meta:
+          id: req_96db7461833e4b90899f1b4af803ed2c
+          created: 1791931735576
+          modified: 1791938878856
+          isPrivate: false
+          description: ""
+          sortKey: -1790123618802.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Filmes
+    meta:
+      id: fld_35fcd2a47cb444b490b523b6f22dfe07
+      created: 1791933217972
+      modified: 1791933217972
+      sortKey: -1791933217972
+      description: ""
+    children:
+      - url: localhost:3000/filmes
+        name: Cria filme
+        meta:
+          id: req_f1ba065ac3e4483d82a0f7bbd4253c84
+          created: 1791933224127
+          modified: 1793147237334
+          isPrivate: false
+          description: ""
+          sortKey: -1791933224127
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"titulo": "As tranças do rei careca que colocou peruca",
+            	"diretoId": "1",
+            	"genero": [
+            		1,3
+            	]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/filmes
+        name: Lista todos filmes
+        meta:
+          id: req_6bb51dbd4d0f41d385a02b1a3242e1a4
+          created: 1793142583740
+          modified: 1793142634212
+          isPrivate: false
+          description: ""
+          sortKey: -1791933224227
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/filmes/6
+        name: Lista filme por ID
+        meta:
+          id: req_d75f53e48a7f48f6873a5d445e18401c
+          created: 1793146770031
+          modified: 1793147255892
+          isPrivate: false
+          description: ""
+          sortKey: -1791933224177
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/filmes/search?titulo
+        name: Lista filmes por filtro
+        meta:
+          id: req_19ef1c4cf95f4b32a472e8b4850dd53f
+          created: 1793150494977
+          modified: 1793150535644
+          isPrivate: false
+          description: ""
+          sortKey: -1791933224152
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Diretores
+    meta:
+      id: fld_60965de1969a4212be175afb3aa2fbe6
+      created: 1791936740663
+      modified: 1791936740663
+      sortKey: -1791028421746
+      description: ""
+    children:
+      - url: localhost:3000/diretores
+        name: Cria diretor
+        meta:
+          id: req_78c9684720bf453e9ef5ae4966d6901a
+          created: 1791936740664
+          modified: 1793143028333
+          isPrivate: false
+          description: ""
+          sortKey: -1791933224127
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Mateus Lindo",
+            	"diretoId": ""
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/diretores
+        name: Lista todos diretores
+        meta:
+          id: req_984d680b5201424eacd43987dd8eae21
+          created: 1791938858409
+          modified: 1791938864824
+          isPrivate: false
+          description: ""
+          sortKey: -1791028455976
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1793139778283
+    modified: 1793139778283
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1793139778279
+    modified: 1793139778279
+    isPrivate: false
